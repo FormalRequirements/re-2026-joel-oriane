@@ -12,7 +12,7 @@ L'objectif est de transformer un habitat passif en un environnement **intelligen
 - Améliorer le **confort et l’autonomie** (guidage nocturne, mobilier adaptatif).
 - Gérer l’**énergie de manière responsable** (priorité aux énergies renouvelables).
 
-## Membres du groupe
+## Membres du groupe (*re-2026-joel-oriane*)
 
 | Nom          | Rôle                                   |
 |--------------|----------------------------------------|
