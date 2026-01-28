@@ -28,6 +28,9 @@ Pour ce travail, nous nous appuyons sur les ressources suivantes :
 - **Référentiel PEGS** : principes de séparation Problème / Solution et hiérarchie des exigences
 
 ---
+## Lien vers le github du projet 
+
+https://github.com/riridrlmdj/projetQitab.git
 
 ## Structure attendu du Dépôt
 
